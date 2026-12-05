@@ -63,3 +63,11 @@ File: model_state.py
 Defines the State class using SQLAlchemy ORM and declarative
 mapping. Maps the class to the states table with an
 auto-incrementing primary key and a required state name.
+
+### Task 7 - All states via SQLAlchemy
+
+File: 7-model_state_fetch_all.py
+
+Retrieves all State objects using a SQLAlchemy session,
+ordered by ascending state ID. Displays each state's
+ID and name.
