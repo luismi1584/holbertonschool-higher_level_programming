@@ -114,3 +114,11 @@ File: 13-model_state_delete_a.py
 
 Deletes all State objects whose names contain the letter a
 using SQLAlchemy and commits the deletions to the database.
+
+### Task 14 - Cities in state
+
+Files: model_city.py, 14-model_city_fetch_by_state.py
+
+Defines a City model with a foreign key referencing states.id.
+Uses SQLAlchemy ORM joins to display cities with their state
+names, ordered by ascending city ID.
