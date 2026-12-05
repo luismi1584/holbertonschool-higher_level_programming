@@ -19,3 +19,10 @@ File: 0-select_states.py
 
 Lists all states from a MySQL database in ascending order by ID
 using MySQLdb and command-line arguments.
+
+### Task 1 - Filter states
+
+File: 1-filter_states.py
+
+Lists states whose names begin with an uppercase N in ascending
+order by ID.
