@@ -26,3 +26,10 @@ File: 1-filter_states.py
 
 Lists states whose names begin with an uppercase N in ascending
 order by ID.
+
+### Task 2 - Filter states by user input
+
+File: 2-my_filter_states.py
+
+Lists states matching a user-provided name using Python's format
+method to construct the SQL query, ordered by ID.
