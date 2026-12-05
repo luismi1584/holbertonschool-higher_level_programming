@@ -100,3 +100,10 @@ File: 11-model_state_insert.py
 
 Creates a new State object named Louisiana using SQLAlchemy,
 commits it to the database, and prints its assigned ID.
+
+### Task 12 - Update a state
+
+File: 12-model_state_update_id_2.py
+
+Updates the State object with ID 2 to New Mexico using
+SQLAlchemy and commits the change to the database.
