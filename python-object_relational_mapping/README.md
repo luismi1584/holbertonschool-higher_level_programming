@@ -122,3 +122,13 @@ Files: model_city.py, 14-model_city_fetch_by_state.py
 Defines a City model with a foreign key referencing states.id.
 Uses SQLAlchemy ORM joins to display cities with their state
 names, ordered by ascending city ID.
+
+### Task 15 - City relationship
+
+Files: relationship_state.py, relationship_city.py,
+100-relationship_states_cities.py
+
+Defines a bidirectional one-to-many relationship between State
+and City models with automatic cascade deletion. Creates the
+database tables and inserts California and San Francisco
+using the State.cities relationship.
