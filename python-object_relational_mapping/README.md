@@ -33,3 +33,10 @@ File: 2-my_filter_states.py
 
 Lists states matching a user-provided name using Python's format
 method to construct the SQL query, ordered by ID.
+
+### Task 3 - SQL Injection
+
+File: 3-my_safe_filter_states.py
+
+Safely filters states by user input using parameterized SQL
+queries to prevent SQL injection.
