@@ -141,3 +141,12 @@ Lists all states and their associated cities using SQLAlchemy
 joined eager loading in a single SELECT query. States and
 cities are displayed in ascending ID order using the
 State.cities relationship.
+
+### Task 17 - From city
+
+File: 102-relationship_cities_states_list.py
+
+Lists all cities and their corresponding state names using
+the City.state relationship in a single SELECT query.
+Results are ordered by ascending city ID. Both directions
+of the ORM relationship support joined eager loading.
