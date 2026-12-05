@@ -40,3 +40,10 @@ File: 3-my_safe_filter_states.py
 
 Safely filters states by user input using parameterized SQL
 queries to prevent SQL injection.
+
+### Task 4 - Cities by states
+
+File: 4-cities_by_state.py
+
+Lists all cities with their corresponding state names using
+a single SQL INNER JOIN query, ordered by city ID.
