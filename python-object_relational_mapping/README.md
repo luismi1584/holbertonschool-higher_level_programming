@@ -47,3 +47,11 @@ File: 4-cities_by_state.py
 
 Lists all cities with their corresponding state names using
 a single SQL INNER JOIN query, ordered by city ID.
+
+### Task 5 - All cities by state
+
+File: 5-filter_cities.py
+
+Lists cities belonging to a specified state using a single
+parameterized SQL JOIN query, ordered by city ID.
+Displays city names separated by commas.
