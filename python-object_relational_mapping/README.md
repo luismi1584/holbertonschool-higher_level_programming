@@ -93,3 +93,10 @@ File: 10-model_state_my_get.py
 Retrieves the ID of a State object by its name using
 SQLAlchemy parameterized filtering to prevent SQL injection.
 Prints Not found when no matching state exists.
+
+### Task 11 - Add a new state
+
+File: 11-model_state_insert.py
+
+Creates a new State object named Louisiana using SQLAlchemy,
+commits it to the database, and prints its assigned ID.
