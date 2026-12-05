@@ -85,3 +85,11 @@ File: 9-model_state_filter_a.py
 
 Retrieves State objects whose names contain the letter a
 using SQLAlchemy filtering, ordered by ascending state ID.
+
+### Task 10 - Get a state
+
+File: 10-model_state_my_get.py
+
+Retrieves the ID of a State object by its name using
+SQLAlchemy parameterized filtering to prevent SQL injection.
+Prints Not found when no matching state exists.
