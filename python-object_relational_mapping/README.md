@@ -71,3 +71,10 @@ File: 7-model_state_fetch_all.py
 Retrieves all State objects using a SQLAlchemy session,
 ordered by ascending state ID. Displays each state's
 ID and name.
+
+### Task 8 - First state
+
+File: 8-model_state_fetch_first.py
+
+Retrieves only the first State object ordered by state ID
+using SQLAlchemy. Prints Nothing if the table is empty.
