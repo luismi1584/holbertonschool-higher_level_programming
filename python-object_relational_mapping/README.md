@@ -107,3 +107,10 @@ File: 12-model_state_update_id_2.py
 
 Updates the State object with ID 2 to New Mexico using
 SQLAlchemy and commits the change to the database.
+
+### Task 13 - Delete states
+
+File: 13-model_state_delete_a.py
+
+Deletes all State objects whose names contain the letter a
+using SQLAlchemy and commits the deletions to the database.
