@@ -78,3 +78,10 @@ File: 8-model_state_fetch_first.py
 
 Retrieves only the first State object ordered by state ID
 using SQLAlchemy. Prints Nothing if the table is empty.
+
+### Task 9 - Contains a
+
+File: 9-model_state_filter_a.py
+
+Retrieves State objects whose names contain the letter a
+using SQLAlchemy filtering, ordered by ascending state ID.
