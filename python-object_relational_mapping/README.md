@@ -132,3 +132,12 @@ Defines a bidirectional one-to-many relationship between State
 and City models with automatic cascade deletion. Creates the
 database tables and inserts California and San Francisco
 using the State.cities relationship.
+
+### Task 16 - List relationship
+
+File: 101-relationship_states_cities_list.py
+
+Lists all states and their associated cities using SQLAlchemy
+joined eager loading in a single SELECT query. States and
+cities are displayed in ascending ID order using the
+State.cities relationship.
