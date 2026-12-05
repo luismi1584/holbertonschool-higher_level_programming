@@ -55,3 +55,11 @@ File: 5-filter_cities.py
 Lists cities belonging to a specified state using a single
 parameterized SQL JOIN query, ordered by city ID.
 Displays city names separated by commas.
+
+### Task 6 - First state model
+
+File: model_state.py
+
+Defines the State class using SQLAlchemy ORM and declarative
+mapping. Maps the class to the states table with an
+auto-incrementing primary key and a required state name.
