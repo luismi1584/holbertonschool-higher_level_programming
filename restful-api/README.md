@@ -8,3 +8,5 @@ authentication, and API documentation using Python.
 - Task 0: Basics of HTTP/HTTPS.
 - Task 1: Consume data from an API using curl.
 - Task 2: Consume and process API data using Python and CSV.
+
+- Task 3: Develop a simple API using Python and http.server.
