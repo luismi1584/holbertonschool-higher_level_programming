@@ -12,3 +12,5 @@ authentication, and API documentation using Python.
 - Task 3: Develop a simple API using Python and http.server.
 
 - Task 4: Develop a RESTful API using Flask with GET and POST requests.
+
+- Task 5: Implement API security using Basic Authentication, JWT, and role-based access control.
