@@ -1,0 +1,10 @@
+# RESTful API
+
+This project covers HTTP/HTTPS, API consumption, API development,
+authentication, and API documentation using Python.
+
+## Tasks
+
+- Task 0: Basics of HTTP/HTTPS.
+- Task 1: Consume data from an API using curl.
+- Task 2: Consume and process API data using Python and CSV.
