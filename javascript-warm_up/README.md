@@ -16,3 +16,4 @@ Introduction to JavaScript programming fundamentals using Node.js.
 | Task | File | Description |
 | --- | --- | --- |
 | 0 | 0-javascript_is_amazing.js | Declare a constant and print its value. |
+| 1 | 1-multi_languages.js | Print three strings on separate lines. |
