@@ -1,0 +1,18 @@
+# JavaScript - Warm up
+
+## Description
+
+Introduction to JavaScript programming fundamentals using Node.js.
+
+## Requirements
+
+- Node.js 14.x
+- Semistandard 16.x
+- Executable JavaScript scripts
+- All scripts end with a newline
+
+## Tasks
+
+| Task | File | Description |
+| --- | --- | --- |
+| 0 | 0-javascript_is_amazing.js | Declare a constant and print its value. |
