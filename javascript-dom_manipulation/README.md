@@ -1,0 +1,42 @@
+# JavaScript - DOM Manipulation
+
+## Description
+
+This project introduces JavaScript DOM manipulation, allowing web pages
+to update their content, styles, and structure dynamically without
+requiring a full page reload.
+
+## Learning Objectives
+
+- Select HTML elements using JavaScript.
+- Differentiate ID, class, and tag name selectors.
+- Modify HTML element styles.
+- Get and update HTML element content.
+- Manipulate the Document Object Model.
+- Make HTTP requests using XMLHttpRequest.
+- Make HTTP requests using the Fetch API.
+- Listen and respond to DOM events.
+- Listen and respond to user events.
+
+## Requirements
+
+- Google Chrome version 57.0 or later.
+- Semistandard-compliant JavaScript.
+- No use of the var keyword.
+- All files must end with a newline.
+- Dynamic actions must not reload the entire HTML page.
+
+## Tasks
+
+| Task | File | Description |
+| --- | --- | --- |
+| 0 | 0-script.js | Change the header text color to red using querySelector. |
+
+## Testing
+
+Open the corresponding HTML test file in a compatible web browser.
+
+Check JavaScript style using:
+
+    semistandard --env browser 0-script.js
+
