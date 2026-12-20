@@ -23,3 +23,4 @@ Introduction to JavaScript programming fundamentals using Node.js.
 | 6 | 6-multi_languages_loop.js | Print three language messages using an array and a loop. |
 | 7 | 7-multi_c.js | Print C is fun a specified number of times using a loop. |
 | 8 | 8-square.js | Print a square of X characters using a loop and string repetition. |
+| 9 | 9-add.js | Add two command-line integers using a reusable function. |
