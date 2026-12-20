@@ -21,3 +21,4 @@ Introduction to JavaScript programming fundamentals using Node.js.
 | 3 | 3-value_argument.js | Print the first command-line argument without using length. |
 | 4 | 4-concat.js | Concatenate two command-line arguments into a sentence. |
 | 6 | 6-multi_languages_loop.js | Print three language messages using an array and a loop. |
+| 7 | 7-multi_c.js | Print C is fun a specified number of times using a loop. |
