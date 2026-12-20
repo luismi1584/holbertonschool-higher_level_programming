@@ -26,3 +26,4 @@ Introduction to JavaScript programming fundamentals using Node.js.
 | 9 | 9-add.js | Add two command-line integers using a reusable function. |
 | 10 | 10-factorial.js | Calculate the factorial of an integer using recursion. |
 | 11 | 11-second_biggest.js | Find the second-largest integer using array manipulation and numerical sorting. |
+| 12 | 12-object.js | Modify a property of an object declared using const. |
