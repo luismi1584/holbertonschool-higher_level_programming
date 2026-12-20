@@ -18,3 +18,4 @@ Introduction to JavaScript programming fundamentals using Node.js.
 | 0 | 0-javascript_is_amazing.js | Declare a constant and print its value. |
 | 1 | 1-multi_languages.js | Print three strings on separate lines. |
 | 2 | 2-arguments.js | Print a message based on the number of command-line arguments. |
+| 3 | 3-value_argument.js | Print the first command-line argument without using length. |
