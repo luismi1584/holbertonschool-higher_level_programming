@@ -31,6 +31,7 @@ requiring a full page reload.
 | Task | File | Description |
 | --- | --- | --- |
 | 0 | 0-script.js | Change the header text color to red using querySelector. |
+| 1 | 1-script.js | Change the header text color to red when the user clicks the red_header element. |
 
 ## Testing
 
