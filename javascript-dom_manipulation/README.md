@@ -33,6 +33,7 @@ requiring a full page reload.
 | 0 | 0-script.js | Change the header text color to red using querySelector. |
 | 1 | 1-script.js | Change the header text color to red when the user clicks the red_header element. |
 | 2 | 2-script.js | Add the red CSS class to the header when the user clicks the red_header element. |
+| 3 | 3-script.js | Toggle the header class between red and green when the user clicks toggle_header. |
 
 ## Testing
 
