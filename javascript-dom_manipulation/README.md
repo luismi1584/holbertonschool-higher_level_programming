@@ -36,6 +36,7 @@ requiring a full page reload.
 | 3 | 3-script.js | Toggle the header class between red and green when the user clicks toggle_header. |
 | 4 | 4-script.js | Dynamically create and append a list item when the user clicks add_item. |
 | 5 | 5-script.js | Update the header text to New Header!!! when the user clicks update_header. |
+| 6 | 6-script.js | Fetch a Star Wars character using the Fetch API and display the character name. |
 
 ## Testing
 
