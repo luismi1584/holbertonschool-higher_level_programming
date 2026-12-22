@@ -38,6 +38,7 @@ requiring a full page reload.
 | 5 | 5-script.js | Update the header text to New Header!!! when the user clicks update_header. |
 | 6 | 6-script.js | Fetch a Star Wars character using the Fetch API and display the character name. |
 | 7 | 7-script.js | Fetch Star Wars movies and dynamically display their titles as HTML list items. |
+| 8 | 8-script.js | Fetch and display a French greeting after the DOM has finished loading. |
 
 ## Testing
 
