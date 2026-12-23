@@ -21,6 +21,7 @@ from JSON, CSV and SQLite databases.
 | Task | File | Description |
 | --- | --- | --- |
 | 0 | task_00_intro.py | Generate personalized invitation files using string templating, input validation and file operations. |
+| 1 | task_01_jinja.py | Create a Flask application with three routes and reusable Jinja HTML templates. |
 
 ## Task 0 Testing
 
@@ -33,3 +34,15 @@ missing attendee information with N/A.
 
 Existing output files are preserved to prevent accidental
 overwriting.
+
+## Task 1 Testing
+
+Activate the Python virtual environment and install Flask.
+
+Run the Flask application:
+
+    python task_01_jinja.py
+
+Open http://localhost:5000/ in a web browser.
+The application provides Home, About and Contact pages
+with shared header and footer templates.
