@@ -24,6 +24,7 @@ from JSON, CSV and SQLite databases.
 | 1 | task_01_jinja.py | Create a Flask application with three routes and reusable Jinja HTML templates. |
 | 2 | task_02_logic.py | Render JSON data dynamically using Jinja loops and conditional statements. |
 | 3 | task_03_files.py | Display and filter products from JSON and CSV files using Flask query parameters. |
+| 4 | task_04_db.py | Display products using JSON, CSV and SQLite. |
 
 ## Task 0 Testing
 
@@ -78,3 +79,30 @@ Example URLs:
 Invalid sources display Wrong source.
 Invalid or nonexistent IDs display Product not found.
 The application uses a shared Jinja template to display products from either data format.
+
+## Task 4 Testing
+
+Run the application:
+
+    python task_04_db.py
+
+Supported data sources:
+
+- JSON: products.json
+- CSV: products.csv
+- SQLite: products.db
+
+Example URLs:
+
+- http://localhost:5000/products?source=json
+- http://localhost:5000/products?source=csv
+- http://localhost:5000/products?source=sql
+- http://localhost:5000/products?source=sql&id=1
+
+All sources use the existing product_display.html template.
+
+Error messages:
+
+- Wrong source
+- Product not found
+- Database error
