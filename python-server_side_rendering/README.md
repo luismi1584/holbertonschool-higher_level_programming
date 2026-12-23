@@ -23,6 +23,7 @@ from JSON, CSV and SQLite databases.
 | 0 | task_00_intro.py | Generate personalized invitation files using string templating, input validation and file operations. |
 | 1 | task_01_jinja.py | Create a Flask application with three routes and reusable Jinja HTML templates. |
 | 2 | task_02_logic.py | Render JSON data dynamically using Jinja loops and conditional statements. |
+| 3 | task_03_files.py | Display and filter products from JSON and CSV files using Flask query parameters. |
 
 ## Task 0 Testing
 
@@ -60,3 +61,20 @@ The application reads items.json and displays the items using Jinja loops and co
 
 An empty list displays the message No items found.
 Changes to the JSON data appear after refreshing the page.
+
+## Task 3 Testing
+
+Run the Flask application:
+
+    python task_03_files.py
+
+Example URLs:
+
+- http://localhost:5000/products?source=json
+- http://localhost:5000/products?source=csv
+- http://localhost:5000/products?source=json&id=1
+- http://localhost:5000/products?source=csv&id=2
+
+Invalid sources display Wrong source.
+Invalid or nonexistent IDs display Product not found.
+The application uses a shared Jinja template to display products from either data format.
