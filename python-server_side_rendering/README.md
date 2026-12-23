@@ -22,6 +22,7 @@ from JSON, CSV and SQLite databases.
 | --- | --- | --- |
 | 0 | task_00_intro.py | Generate personalized invitation files using string templating, input validation and file operations. |
 | 1 | task_01_jinja.py | Create a Flask application with three routes and reusable Jinja HTML templates. |
+| 2 | task_02_logic.py | Render JSON data dynamically using Jinja loops and conditional statements. |
 
 ## Task 0 Testing
 
@@ -46,3 +47,16 @@ Run the Flask application:
 Open http://localhost:5000/ in a web browser.
 The application provides Home, About and Contact pages
 with shared header and footer templates.
+
+## Task 2 Testing
+
+Run the Flask application:
+
+    python task_02_logic.py
+
+Open http://localhost:5000/items in a browser.
+
+The application reads items.json and displays the items using Jinja loops and conditional statements.
+
+An empty list displays the message No items found.
+Changes to the JSON data appear after refreshing the page.
